@@ -1,3 +1,5 @@
+# Runs the staging workflow when a pull request receives the 'stage' label.
+
 name: Stage the app
 
 on:
